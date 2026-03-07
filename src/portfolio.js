@@ -26,7 +26,7 @@ const greeting = {
     "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
+    "https://drive.google.com/file/d/1C1X3XAxpMjPTlrap_-Ttsf6cn6LVeLtb/view?usp=drivesdk", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -157,7 +157,7 @@ const workExperiences = {
       role: "web developement intern",
       company: "Cognifyz technology",
       companylogo: require("./assets/images/exper.webp"),
-      date: "may 2024 - july 2024",
+      date: "Dec 2024 - March 2024",
       desc: "A Web Development Intern assists in designing, developing, and maintaining websites or web applications using technologies like HTML, CSS, JavaScript, and frameworks. They gain hands-on experience in coding, debugging, and optimizing web performance while collaborating with developers and designers.",
       descBullets: [
         "Completed a virtual internship program at cognifyz technology.",
@@ -219,13 +219,13 @@ const bigProjects = {
       ]
     },
     {
-      image: require("./assets/images/food.jpg"),
-      projectName: "Food Ingredient Showcase website",
+      image: require("./assets/images/stockfyy.jpg"),
+      projectName: "Stockfyy-web",
       projectDesc: "A responsive Food Recipe Website that lets users explore delicious dishes with step-by-step instructions.",
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://food-recipy-webpage.netlify.app/"
+          url: "https://stockfyy-frontend.vercel.app/"
         },
         
       ]
@@ -280,7 +280,7 @@ const achievementSection = {
       image: require("./assets/images/exper.webp"),
       imageAlt: "PWA Logo",
       footerLink: [
-        {name: "view Certification", url: "https://drive.google.com/file/d/1MYblfQbG_4cvTe-JAOKoe7hBEkj6B0Z6/view?usp=drivesdk"},
+        {name: "view Certification", url: "https://drive.google.com/file/d/15qk8YuHMzlxcs4GO2R2aGbsDRqnoXXMh/view?usp=drivesdk"},
         {
           name: "About cognifyz",
           url: "https://www.linkedin.com/posts/vishva-k003_snsinstitutions-sns-cognifyztechnologies-activity-7173919765185458177-CKP6?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEDeivwByMGEtUGsYQDxgFJ1-5UKk9dQbWQ"
